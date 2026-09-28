@@ -1,6 +1,6 @@
 name: inflight_request_manager
 description: "A Flutter package to manage in-flight asynchronous requests efficiently."
-version: 0.1.1
+version: 0.1.1+1
 homepage: https://github.com/Kanyade/inflight-request-manager
 repository: https://github.com/Kanyade/inflight-request-manager
 
